@@ -69,3 +69,18 @@ h1,h2,h3{text-align:center;text-wrap:balance}
 .hero .hero-grid .hero-copy>p{margin-inline:auto}
 .threads-lead,.threads-close{text-align:center;max-width:34rem;margin:0 auto 1.6rem}.threads-close{margin:1.6rem auto 0;font-size:1.25rem;color:#2a0d0b}
 .audience{text-align:center}
+
+.launch-line i{font-style:normal}
+.dm-note{font-size:.9rem}
+/* phone spacing only; desktop unchanged */
+@media(max-width:899px){
+.hero .hero-grid .hero-copy>*{margin-block:0 1.6rem}
+.hero .hero-grid .hero-copy>.eyebrow{margin-top:1rem}
+.hero .hero-grid .hero-copy>h1{line-height:1.2;margin-bottom:1.4rem}
+.hero .hero-grid .hero-copy>.launch-line{line-height:1.9;margin-block:.6rem 2rem}
+.launch-line span{display:block}.launch-line i,.launch-line br{display:none}
+.launch-line br+span{margin-top:.9rem}
+.hero .hero-grid .hero-copy>.status-line{margin-bottom:1.4rem}
+.hero .hero-grid .hero-copy>.cta-row{margin-bottom:1.2rem}
+.hero{padding-bottom:1.5rem}
+}
