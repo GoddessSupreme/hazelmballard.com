@@ -67,3 +67,5 @@ h1,h2,h3{text-align:center;text-wrap:balance}
 .hero-copy{text-align:center}.hero-copy .cta-row{justify-content:center}
 .hero-copy>*{margin-left:auto;margin-right:auto}
 .hero .hero-grid .hero-copy>p{margin-inline:auto}
+.threads-lead,.threads-close{text-align:center;max-width:34rem;margin:0 auto 1.6rem}.threads-close{margin:1.6rem auto 0;font-size:1.25rem;color:#2a0d0b}
+.audience{text-align:center}
