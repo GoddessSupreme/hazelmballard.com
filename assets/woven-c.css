@@ -84,3 +84,10 @@ h1,h2,h3{text-align:center;text-wrap:balance}
 .hero .hero-grid .hero-copy>.cta-row{margin-bottom:1.2rem}
 .hero{padding-bottom:1.5rem}
 }
+.story-hook{font-size:1.3rem;font-style:italic;text-align:center;color:#86070a;max-width:32rem;margin:0 auto 1.6rem}
+/* iPad and other touch tablets */
+@media(min-width:900px) and (max-width:1400px) and (any-pointer:coarse){
+.hero .hero-grid .hero-copy>*{margin-block:0 1.6rem}
+.hero .hero-grid .hero-copy>h1{line-height:1.18}
+.hero .hero-grid .hero-copy>.launch-line{line-height:2;margin-block:.6rem 1.8rem}
+}
