@@ -91,3 +91,5 @@ h1,h2,h3{text-align:center;text-wrap:balance}
 .hero .hero-grid .hero-copy>h1{line-height:1.18}
 .hero .hero-grid .hero-copy>.launch-line{line-height:2;margin-block:.6rem 1.8rem}
 }
+.story .closing{text-align:center}
+.story .cta-row{justify-content:center}
