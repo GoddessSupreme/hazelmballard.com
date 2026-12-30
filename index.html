@@ -53,7 +53,9 @@
   </script>
   <script type="module" crossorigin src="/assets/main-c4.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/site-CJhRRRok.css">
-  <link rel="stylesheet" href="/assets/woven-c.css?v=5">
+  <link rel="stylesheet" href="/assets/woven-c.css?v=6">
+  <link rel="stylesheet" href="/assets/contact.css">
+  <script src="/assets/contact.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -274,8 +276,28 @@
       <div class="footer-block">
         <h2>Press &amp; Speaking</h2>
         <p>Every audience deserves the whole story. Hazel tells it.</p>
-        <a class="btn" href="https://ig.me/m/woventhebook" target="_blank" rel="noopener">Request an interview or review copy</a>
-        <p class="dm-note">Opens an Instagram message to @woventhebook.</p>
+        <details class="contact" id="contact">
+          <summary class="btn">Request an interview or review copy</summary>
+          <form class="contact-form" action="https://formspree.io/f/mljnzydy" method="POST">
+            <label>Name<input type="text" name="name" autocomplete="name" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" required></label>
+            <label>Reason
+              <select name="reason" required>
+                <option value="" disabled selected>Choose one</option>
+                <option>Interview</option>
+                <option>Review copy</option>
+                <option>Speaking</option>
+                <option>Book club</option>
+                <option>Something else</option>
+              </select>
+            </label>
+            <label>Message<textarea name="message" rows="5" required></textarea></label>
+            <input type="hidden" name="_subject" value="Woven contact form">
+            <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="btn" type="submit">Send message</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </details>
         <p class="footer-links"><a href="/woven-media-kit.pdf" target="_blank" rel="noopener noreferrer">Media kit</a><a href="/press.html">Media pitch</a></p>
       </div>
 
