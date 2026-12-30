@@ -4,14 +4,11 @@
   var form = document.getElementById('signup-form');
   var status = document.getElementById('form-status');
   if (!link || !form || !status) return;
-  var hint = form.querySelector('.kit-hint');
   var done = form.querySelector('.kit-ready');
   link.addEventListener('click', function (e) {
-    // If the form is not on screen, leave the link as a direct download.
+    // If the form is not on screen, follow the link to the kit page.
     if (!form.offsetParent) return;
     e.preventDefault();
-    hint.hidden = false;
-    form.querySelector('[data-form-button]').textContent = 'Get the free kit';
     form.scrollIntoView({ behavior: 'smooth', block: 'center' });
     form.querySelector('#email').focus({ preventScroll: true });
   });
