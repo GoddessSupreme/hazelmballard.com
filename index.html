@@ -53,9 +53,10 @@
   </script>
   <script type="module" crossorigin src="/assets/main-c4.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/site-CJhRRRok.css">
-  <link rel="stylesheet" href="/assets/woven-c.css?v=8">
+  <link rel="stylesheet" href="/assets/woven-c.css?v=9">
   <link rel="stylesheet" href="/assets/contact.css">
   <script src="/assets/contact.js" defer></script>
+  <script src="/assets/kit.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -194,7 +195,8 @@
         <p class="eyebrow">Free for readers</p>
         <h2 id="bookclub-heading">The Book Club Kit</h2>
         <p>Gather your circle. Discussion questions for all nine chapters, a red-yarn opening ritual, and a guided activity to recover one woman's name.</p>
-        <a class="btn" href="/downloads/woven-book-club-kit.pdf" download>Get the free kit (PDF)</a>
+        <p>Sign up with your email and your download appears.</p>
+        <a class="btn" href="/downloads/woven-book-club-kit.pdf" download data-kit-link>Get the free kit</a>
       </div>
     </section>
 
@@ -255,6 +257,7 @@
         </div>
 
         <form class="signup-form" id="signup-form" novalidate>
+          <p class="kit-hint" hidden>Enter your email to get the Book Club Kit. You'll also hear about <em>Woven</em>.</p>
           <label for="email">Email address</label>
           <div class="form-row">
             <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="Your email address" required>
@@ -262,6 +265,7 @@
           </div>
           <p class="privacy">Only emails about <em>Woven</em> and Hazel's writing. Unsubscribe anytime.</p>
           <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <p class="kit-ready" hidden><a class="btn" href="/downloads/woven-book-club-kit.pdf" download>Download the Book Club Kit (PDF)</a></p>
         </form>
       </div>
     </section>

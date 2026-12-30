@@ -93,3 +93,7 @@ h1,h2,h3{text-align:center;text-wrap:balance}
 }
 .story .closing{text-align:center}
 .story .cta-row{justify-content:center}
+
+.kit-hint{font-weight:600}
+.kit-ready{margin-top:18px;text-align:center}
+.signup-form [hidden]{display:none!important}
