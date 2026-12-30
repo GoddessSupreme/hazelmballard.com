@@ -97,3 +97,5 @@ h1,h2,h3{text-align:center;text-wrap:balance}
 .kit-hint{font-weight:600}
 .kit-ready{margin-top:18px;text-align:center}
 .signup-form [hidden]{display:none!important}
+.preorder-row{display:flex;flex-direction:column;align-items:center;gap:8px;margin:20px 0 28px}
+.preorder-row span{font-size:.95rem}

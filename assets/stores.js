@@ -17,3 +17,8 @@ if (open.length) {
     list.prepend(a);
   });
 }
+
+// The universal ebook link stays; only its wording changes once the book is out.
+if (today >= "2027-01-09") {
+  document.querySelectorAll("[data-preorder]").forEach(a => { a.textContent = "Get the ebook"; });
+}
