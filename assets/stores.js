@@ -1,5 +1,5 @@
 // Paste each store link between the quotes. Buttons appear on that store's date.
-const amazon = { label: "Buy on Amazon", url: "", from: "2027-01-07" };
+const amazon = { label: "Buy on Amazon", url: "https://www.amazon.com/dp/B0HYM8GM36", from: "2027-01-07" };
 const others = [
   { label: "Bookshop.org", url: "", from: "2027-01-09" },
   { label: "Barnes & Noble", url: "", from: "2027-01-09" }
